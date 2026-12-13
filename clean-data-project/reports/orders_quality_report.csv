@@ -1,0 +1,8 @@
+column,missing_values,data_type
+order_id,0,int64
+customer_id,0,int64
+order_date,0,object
+status,0,object
+payment_mode,0,object
+amount,1,object
+city,1,object
