@@ -1,0 +1,56 @@
+[
+  {
+    "customer_id": 1,
+    "name": "Asha",
+    "city": "Pune",
+    "email": "asha@example.com"
+  },
+  {
+    "customer_id": 2,
+    "name": "Rahul",
+    "city": "Bengaluru",
+    "email": "rahul@example.com"
+  },
+  {
+    "customer_id": 3,
+    "name": "Neha",
+    "city": "Delhi",
+    "email": ""
+  },
+  {
+    "customer_id": 4,
+    "name": "Vikram",
+    "city": "Mumbai",
+    "email": "vikram@example.com"
+  },
+  {
+    "customer_id": 5,
+    "name": "Ira",
+    "city": "Jaipur",
+    "email": "ira@example.com"
+  },
+  {
+    "customer_id": 6,
+    "name": "Kabir",
+    "city": "Jaipur",
+    "email": null
+  },
+  {
+    "customer_id": 7,
+    "name": "Mira",
+    "city": "Delhi",
+    "email": "mira@example.com"
+  },
+  {
+    "customer_id": 8,
+    "name": "Dev",
+    "city": "Pune",
+    "email": "dev@example.com"
+  },
+  {
+    "customer_id": 9,
+    "name": "Sara",
+    "city": "Hyderabad",
+    "email": "sara@example.com"
+  }
+]
