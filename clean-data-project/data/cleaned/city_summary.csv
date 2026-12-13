@@ -1,5 +1,0 @@
-city,orders_count,total_revenue,avg_order_value,max_order_value
-Bengaluru,2,2900,1450.0,2000
-Pune,2,2700,1350.0,1500
-Delhi,2,2350,1175.0,1300
-Hyderabad,1,2250,2250.0,2250
